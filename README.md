@@ -3,13 +3,13 @@ hello coders! i am rizky herawan
 ## Skills
  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,express,mysql,dart,flutter,py,vercel,supabase" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,express,mysql,postgreesql,dart,flutter,py,vercel,supabase" alt="Skills" />
 </p>
  
 ## Tools
  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,laragon" alt="Tools" />
 </p>
 
 ## GitHub Stats
