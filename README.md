@@ -3,7 +3,7 @@ hello coders! i am rizky herawan
 ## Skills
  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,express,mysql,postgree,dart,flutter,py,vercel,supabase" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,tailwind,nodejs,express,mysql,postgree,dart,flutter,py,vercel,supabase" alt="Skills" />
 </p>
  
 ## Tools
