@@ -1,15 +1,17 @@
 hello coders! i am rizky herawan
  
-## Skills
- 
+## skills
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,express,mysql,postgrest,dart,flutter,py" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,express,mysql,postgres,dart,flutter,py" alt="Skills" />
 </p>
- 
-## Tools
- 
+
+## tools
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,shields.io,git,github,vercel,supabase" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel,supabase" alt="Tools" />
+  <br />
+  <img src="https://img.shields.io/badge/Laragon-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD" alt="Laragon" />
 </p>
 
 ## GitHub Stats
