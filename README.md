@@ -9,7 +9,7 @@ hello coders! i am rizky herawan
 ## tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel,supabase,firebase" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,vercel,supabase,firebase,postman" alt="Tools" />
   <br />
   <img src="https://img.shields.io/badge/Laragon-242938?style=for-the-badge&logo=laragon&logoColor=0E83CD" alt="Laragon" />
 </p>
